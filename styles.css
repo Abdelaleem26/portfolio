@@ -1,5 +1,5 @@
 /* ============================================================
-   Abdelaleem Gamal Abdelaleem — portfolio
+   Abdelaleem Gamal Abdelaleem portfolio site
    Hand-coded HTML/CSS/JS, no build step
    ============================================================ */
 
@@ -203,7 +203,7 @@ img, svg { max-width: 100%; height: auto; }
 /* ---------- 1 · Cover ---------- */
 .hero {
   position: relative;
-  padding: 72px 0 78px;
+  padding: 62px 0 64px;
   isolation: isolate;
 }
 .hero-bg {
@@ -245,7 +245,7 @@ img, svg { max-width: 100%; height: auto; }
   border-radius: 999px;
   margin-bottom: 22px;
 }
-.dot-live {
+.live-dot {
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -319,9 +319,9 @@ img, svg { max-width: 100%; height: auto; }
   color: #d3d9dd;
   white-space: pre;
 }
-.c-key { color: #a8bccb; }
-.c-fn { color: #c9bdaa; }
-.c-str { color: #a9bfa6; }
+.code-key { color: #a8bccb; }
+.code-fn { color: #c9bdaa; }
+.code-str { color: #a9bfa6; }
 .code-foot {
   padding: 0 16px 16px;
   font-family: var(--mono);
@@ -345,36 +345,24 @@ img, svg { max-width: 100%; height: auto; }
 }
 
 /* ---------- Sections ---------- */
-.section { padding: 84px 0; scroll-margin-top: 76px; position: relative; }
+.section { padding: 66px 0; scroll-margin-top: 76px; position: relative; }
 .section-alt {
   background: var(--paper-alt);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
-.section-head { max-width: 680px; margin-bottom: 40px; }
+.section-head { max-width: 680px; margin-bottom: 30px; }
 .section-num {
   font-family: var(--mono);
   font-size: 11.5px;
   font-weight: 500;
   letter-spacing: .2em;
   color: var(--ink-3);
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 .section-head h2 { font-size: clamp(1.6rem, 2.8vw, 2.15rem); }
 .section-lead { margin-top: 10px; font-size: 16px; color: var(--ink-2); max-width: 62ch; }
-
-.honest-note {
-  margin-top: 30px;
-  padding: 16px 20px;
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-inline-start: 2px solid var(--sand);
-  border-radius: var(--radius-sm);
-  font-size: 14.5px;
-  color: var(--ink-2);
-}
-.honest-note strong { color: var(--ink); font-weight: 600; }
 
 /* ---------- 2 · About ---------- */
 .about-grid {
@@ -422,7 +410,7 @@ img, svg { max-width: 100%; height: auto; }
 .fact-card dd { color: var(--ink); font-weight: 500; text-align: end; }
 
 /* ---------- 3 · Education ---------- */
-.edu-card {
+.education-card {
   display: flex;
   align-items: center;
   gap: 18px;
@@ -431,7 +419,7 @@ img, svg { max-width: 100%; height: auto; }
   border-radius: var(--radius);
   padding: 24px 22px;
 }
-.edu-mark {
+.education-mark {
   width: 52px;
   height: 52px;
   border-radius: 12px;
@@ -445,10 +433,10 @@ img, svg { max-width: 100%; height: auto; }
   color: var(--ink-3);
   flex-shrink: 0;
 }
-.edu-body { min-width: 0; }
-.edu-body h3 { font-size: 17px; font-weight: 600; margin-bottom: 3px; }
-.edu-sub { font-size: 14.5px; color: var(--ink-2); }
-.edu-pill {
+.education-body { min-width: 0; }
+.education-body h3 { font-size: 17px; font-weight: 600; margin-bottom: 3px; }
+.education-sub { font-size: 14.5px; color: var(--ink-2); }
+.education-pill {
   margin-inline-start: auto;
   font-size: 12.5px;
   color: var(--ink-2);
@@ -479,7 +467,7 @@ img, svg { max-width: 100%; height: auto; }
   background: var(--paper);
   border: 1.5px solid var(--accent);
 }
-.tl-when {
+.timeline-when {
   font-family: var(--mono);
   font-size: 11.5px;
   font-weight: 500;
@@ -488,10 +476,10 @@ img, svg { max-width: 100%; height: auto; }
   text-transform: uppercase;
   margin-bottom: 6px;
 }
-.tl-body h3 { font-size: 17.5px; margin-bottom: 6px; font-weight: 600; }
-.tl-body p { color: var(--ink-2); font-size: 15.5px; max-width: 66ch; }
-.tl-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
-.tl-links a {
+.timeline-body h3 { font-size: 17.5px; margin-bottom: 6px; font-weight: 600; }
+.timeline-body p { color: var(--ink-2); font-size: 15.5px; max-width: 66ch; }
+.timeline-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+.timeline-links a {
   font-family: var(--mono);
   font-size: 11.5px;
   padding: 4px 11px;
@@ -501,7 +489,7 @@ img, svg { max-width: 100%; height: auto; }
   color: var(--ink-2);
   transition: border-color .15s ease, color .15s ease;
 }
-.tl-links a:hover { border-color: var(--line-strong); color: var(--ink); text-decoration: none; }
+.timeline-links a:hover { border-color: var(--line-strong); color: var(--ink); text-decoration: none; }
 
 /* ---------- 5 · Skills ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -546,26 +534,39 @@ img, svg { max-width: 100%; height: auto; }
 .skill-note { margin-top: 12px; font-size: 12.5px; color: var(--ink-3); }
 
 /* ---------- 6 · Projects ---------- */
-.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .project-card {
   display: flex;
   flex-direction: column;
+  padding: 12px;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 22px 20px 20px;
-  color: var(--ink);
   transition: border-color .16s ease, box-shadow .16s ease;
 }
-.project-card:hover {
-  border-color: var(--line-strong);
-  box-shadow: var(--shadow-md);
-  color: var(--ink);
-  text-decoration: none;
+.project-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); }
+.project-card--feature {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
 }
-.project-card--wide { grid-column: span 2; }
-.pc-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.pc-tag {
+.project-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--paper-alt);
+}
+.project-body { display: flex; flex-direction: column; flex: 1; padding: 14px 6px 4px; }
+.project-card--feature .project-body { padding: 4px 10px 4px 0; }
+.project-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.project-tag {
   font-size: 11.5px;
   font-weight: 500;
   color: var(--ink-2);
@@ -574,20 +575,19 @@ img, svg { max-width: 100%; height: auto; }
   padding: 3px 9px;
   border-radius: 6px;
 }
-.pc-badge {
+.project-badge {
   font-size: 11px;
-  font-weight: 400;
   color: var(--ink-3);
   border: 1px solid var(--line);
   padding: 3px 9px;
   border-radius: 999px;
   white-space: nowrap;
 }
-.project-card h3 { font-size: 17px; margin-bottom: 7px; font-weight: 600; }
-.project-card--wide h3 { font-size: 19px; }
+.project-card h3 { font-size: 16.5px; font-weight: 600; margin-bottom: 6px; }
+.project-card--feature h3 { font-size: 19px; }
 .project-card p { font-size: 14.5px; color: var(--ink-2); }
-.pc-langs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 14px; }
-.pc-langs li {
+.project-langs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 12px; }
+.project-langs li {
   font-family: var(--mono);
   font-size: 11px;
   color: var(--ink-3);
@@ -596,41 +596,29 @@ img, svg { max-width: 100%; height: auto; }
   border-radius: 5px;
   padding: 1px 7px;
 }
-.pc-actions {
-  margin-top: auto;
-  padding-top: 14px;
+.project-actions {
   display: flex;
-  align-items: baseline;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 6px 18px;
+  margin-top: auto;
+  padding-top: 13px;
 }
-.pc-demo {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--ink);
+.project-demo {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
 }
-.pc-demo:hover { color: var(--accent); text-decoration: none; }
-.pc-demo span { display: inline-block; transition: transform .16s ease; }
-.project-card:hover .pc-demo span { transform: translateX(3px); }
-.pc-code { font-size: 12.5px; color: var(--ink-3); }
-.pc-code:hover { color: var(--ink-2); }
-.pc-note { margin-top: 8px; font-size: 12px; color: var(--ink-3); }
-.pc-note code { font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); }
-.pc-link {
-  margin-top: auto;
-  padding-top: 14px;
-  font-size: 13.5px;
-  font-weight: 500;
-  color: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-}
-.pc-link span { transition: transform .16s ease; display: inline-block; }
-.project-card:hover .pc-link span { transform: translateX(3px); }
+.project-demo:hover { color: var(--accent); text-decoration: none; }
+.project-demo span { display: inline-block; transition: transform .16s ease; }
+.project-card:hover .project-demo span { transform: translateX(3px); }
+.project-code { font-size: 12.5px; color: var(--ink-3); }
+.project-code:hover { color: var(--ink-2); }
+.project-note { margin-top: 8px; font-size: 12px; color: var(--ink-3); }
+.project-note code { font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); }
 
 /* ---------- 7 · Services ---------- */
 .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(258px, 1fr)); gap: 16px; }
@@ -644,15 +632,15 @@ img, svg { max-width: 100%; height: auto; }
 }
 .service-card h3 { font-size: 16.5px; margin-bottom: 4px; font-weight: 600; }
 .service-for { font-size: 13px; color: var(--ink-3); margin-bottom: 15px; }
-.ticks { display: grid; gap: 8px; }
-.ticks li {
+.checklist { display: grid; gap: 8px; }
+.checklist li {
   position: relative;
   padding-inline-start: 24px;
   font-size: 14.5px;
   color: var(--ink-2);
   line-height: 1.6;
 }
-.ticks li::before {
+.checklist li::before {
   content: "✓";
   position: absolute;
   inset-inline-start: 0;
@@ -713,8 +701,8 @@ img, svg { max-width: 100%; height: auto; }
 .stat span { font-size: 13px; color: var(--ink-3); }
 
 /* ---------- 9 · Testimonials ---------- */
-.testi-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
-.testi-card {
+.testimonial-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.testimonial-card {
   display: flex;
   flex-direction: column;
   background: var(--card);
@@ -724,12 +712,10 @@ img, svg { max-width: 100%; height: auto; }
   color: var(--ink);
   transition: border-color .16s ease, box-shadow .16s ease;
 }
-a.testi-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); color: var(--ink); text-decoration: none; }
-.testi-card h3 { font-size: 16px; margin-bottom: 7px; font-weight: 600; }
-.testi-card p { font-size: 14.5px; color: var(--ink-2); }
-.testi-card--honest { background: transparent; border-style: dashed; }
-.testi-quote { font-size: 15.5px !important; font-weight: 500; color: var(--ink) !important; margin-bottom: 14px; }
-.testi-ico {
+a.testimonial-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); color: var(--ink); text-decoration: none; }
+.testimonial-card h3 { font-size: 16px; margin-bottom: 7px; font-weight: 600; }
+.testimonial-card p { font-size: 14.5px; color: var(--ink-2); }
+.testimonial-ico {
   display: grid;
   place-items: center;
   width: 28px;
@@ -745,7 +731,7 @@ a.testi-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-
 .cta {
   background: var(--code-bg);
   color: #eef1f2;
-  padding: 76px 0;
+  padding: 62px 0;
   scroll-margin-top: 0;
   border-top: 1px solid var(--line);
 }
@@ -763,7 +749,7 @@ a.testi-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-
 .site-footer {
   background: var(--paper-alt);
   color: var(--ink-3);
-  padding: 44px 0 34px;
+  padding: 36px 0 28px;
   font-size: 14px;
   border-top: 1px solid var(--line);
 }
@@ -794,7 +780,7 @@ a.testi-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 38px; }
   .hero-visual { max-width: 520px; }
   .about-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .testi-grid { grid-template-columns: 1fr 1fr; }
+  .testimonial-grid { grid-template-columns: 1fr 1fr; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -818,20 +804,20 @@ a.testi-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-
   .site-nav ul { flex-direction: column; align-items: stretch; gap: 1px; }
   .site-nav a { padding: 12px 10px; font-size: 15.5px; border-radius: 8px; }
   .site-nav .nav-cta { margin: 10px 0 0; text-align: center; padding: 12px; }
-  .hero { padding: 52px 0 46px; }
-  .section { padding: 62px 0; }
-  .section-head { margin-bottom: 30px; }
+  .hero { padding: 44px 0 40px; }
+  .section { padding: 48px 0; }
+  .section-head { margin-bottom: 26px; }
   .projects-grid { grid-template-columns: minmax(0, 1fr); }
-  .project-card--wide { grid-column: span 1; }
+  .project-card--feature { grid-column: span 1; grid-template-columns: minmax(0, 1fr); gap: 0; }
   .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: 1fr; gap: 14px; }
   .footer-inner { grid-template-columns: 1fr; }
-  .cta { padding: 62px 0; }
+  .cta { padding: 50px 0; }
 }
 
 @media (max-width: 640px) {
   .skills-grid { grid-template-columns: minmax(0, 1fr); }
-  .testi-grid { grid-template-columns: minmax(0, 1fr); }
+  .testimonial-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 600px) {
@@ -860,10 +846,11 @@ a.testi-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-
   .stat span { font-size: 12.5px; }
   .timeline { padding-inline-start: 18px; }
   .timeline > li::before { inset-inline-start: -25px; }
-  .project-card, .service-card, .skill-card, .testi-card { padding: 20px 17px; }
-  .edu-card { flex-wrap: wrap; gap: 14px; padding: 20px 17px; }
-  .edu-pill { margin-inline-start: 0; }
-  .honest-note { padding: 14px 16px; font-size: 14px; }
+  .project-card { padding: 10px; }
+  .service-card, .skill-card, .testimonial-card { padding: 20px 17px; }
+  .project-body { padding: 12px 4px 2px; }
+  .education-card { flex-wrap: wrap; gap: 14px; padding: 20px 17px; }
+  .education-pill { margin-inline-start: 0; }
   .cta h2 { font-size: 1.45rem; }
 }
 
