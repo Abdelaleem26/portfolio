@@ -1,5 +1,5 @@
 /* ============================================================
-   Abdelaleem Gamal Abdelaleem portfolio site
+   Abdelaleem Gamal portfolio site
    Hand-coded HTML/CSS/JS, no build step
    ============================================================ */
 
@@ -861,3 +861,8 @@ a.testimonial-card:hover { border-color: var(--line-strong); box-shadow: var(--s
     transition-duration: .001ms !important;
   }
 }
+
+/* Link inside the proof cards */
+.pc-link { font-weight: 600; }
+
+.education-card + .education-card { margin-top: 16px; }

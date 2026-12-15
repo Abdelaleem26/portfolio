@@ -1,4 +1,4 @@
-/* التنقّل والتفاعل — بدون أي مكتبات */
+/* Navigation and small interactions, no libraries */
 (function () {
   "use strict";
 
@@ -7,19 +7,19 @@
   var nav = document.getElementById("site-nav");
   var navLinks = Array.prototype.slice.call(document.querySelectorAll("#site-nav a"));
 
-  /* --- قائمة الموبايل --- */
+  /* Mobile menu */
   function closeNav() {
     if (!nav || !toggle) return;
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-label", "فتح القائمة");
+    toggle.setAttribute("aria-label", "Open menu");
   }
 
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      toggle.setAttribute("aria-label", open ? "قفل القائمة" : "فتح القائمة");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
 
     navLinks.forEach(function (link) {
@@ -41,7 +41,7 @@
     });
   }
 
-  /* --- ظل الهيدر عند التمرير --- */
+  /* Header shadow on scroll */
   if (header) {
     var onScroll = function () {
       header.classList.toggle("is-stuck", window.scrollY > 8);
@@ -50,7 +50,7 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  /* --- تمييز القسم الحالي في القائمة --- */
+  /* Highlight the current section in the nav */
   var sections = Array.prototype.slice
     .call(document.querySelectorAll("main section[id]"))
     .filter(function (s) { return s.id; });
