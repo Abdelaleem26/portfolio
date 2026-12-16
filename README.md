@@ -23,9 +23,17 @@ Open `index.html` in your browser.
 
 ## Screenshots
 
-| Laravel HR System | Banda store demo |
+| Portfolio | Dr. Mohamed Adel Clinic |
 |---|---|
-| ![Laravel HR System repository](images/laravel-hr-system.jpg) | ![Banda store demo](images/banda-store.jpg) |
+| ![Portfolio home](screenshots/1-home.png) | ![Dr. Mohamed Adel Clinic](images/dr-mohamed-adel-clinic.jpg) |
+
+| Banda store demo | Haj Sobhi restaurant menu |
+|---|---|
+| ![Banda store demo](images/banda-store.jpg) | ![Haj Sobhi restaurant menu](images/haj-sobhi-menu.jpg) |
+
+| Al-Ibtisama Dental Clinics | Laravel HR System |
+|---|---|
+| ![Al-Ibtisama Dental Clinics](images/lulu-dental-clinic.jpg) | ![Laravel HR System repository](images/laravel-hr-system.jpg) |
 
 | Lumière restaurant demo | Chat room |
 |---|---|
@@ -33,5 +41,3 @@ Open `index.html` in your browser.
 
 ## Contact
 - WhatsApp: [+20 106 679 5672](https://wa.me/201066795672)
-- LinkedIn: https://www.linkedin.com/in/abdelaleem-gamal
-- GitHub: https://github.com/Abdelaleem26
