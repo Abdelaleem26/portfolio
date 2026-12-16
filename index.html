@@ -1,498 +1,226 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abdelaleem Gamal | Junior Full-Stack Developer — PHP &amp; Laravel</title>
-<meta name="description" content="Abdelaleem Gamal, Junior Full-Stack Developer in Mansoura, Egypt. Laravel backends with PHP and MySQL, Sanctum-secured REST APIs, and mobile-first websites for local businesses.">
-<meta name="theme-color" content="#0f5f52">
-<meta property="og:title" content="Abdelaleem Gamal | Junior Full-Stack Developer — PHP &amp; Laravel">
-<meta property="og:description" content="Full-stack Laravel systems, Sanctum-secured REST APIs and mobile-first websites — built end to end, code public on GitHub.">
+<title>Abdelaleem Gamal — Junior Full-Stack Developer</title>
+<meta name="description" content="I'm Abdelaleem Gamal, a Junior Full-Stack Developer in Mansoura, Egypt. I work with PHP, Laravel and MySQL, and build websites with HTML, CSS and JavaScript.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Abdelaleem Gamal — Junior Full-Stack Developer">
+<meta property="og:description" content="PHP, Laravel and MySQL. Projects and contact details.">
 <meta property="og:type" content="profile">
 <meta property="og:image" content="https://abdelaleem26.github.io/portfolio/images/laravel-hr-system.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5f52'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='32' font-weight='700' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a1a1a'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='32' font-weight='700' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip-link" href="#about">Skip to content</a>
 
-<header class="site-header" id="top">
+<header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#cover">
-      <span class="brand-mark" aria-hidden="true">A</span>
-      <span class="brand-text">Abdelaleem Gamal<small>Junior Full-Stack · Laravel</small></span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Sections">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#testimonials">Testimonials</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
-      </ul>
+    <a class="brand" href="#top">Abdelaleem Gamal</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main class="wrap" id="top">
 
-<!-- cover -->
-<section id="cover" class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Junior Full-Stack Developer · Mansoura, Egypt</p>
-      <h1>Abdelaleem Gamal</h1>
-      <p class="hero-role">I build Laravel backends and mobile-first websites</p>
-      <p class="hero-lead">
-        PHP and MySQL behind the screen, Sanctum-secured REST APIs, and light front ends that work on any phone —
-        for restaurants, clinics and shops — complete systems, from database to the screen your customer touches.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">See my work</a>
-        <a class="btn btn-ghost" href="#contact">Get in touch</a>
-      </div>
-      <ul class="hero-facts">
-        <li><strong>8</strong><span>public repositories</span></li>
-        <li><strong>Laravel 12</strong><span>+ PHP 8.2</span></li>
-        <li><strong>Remote &amp; freelance</strong><span>projects and collaboration</span></li>
-      </ul>
-    </div>
+  <!-- intro -->
+  <section class="intro">
+    <h1>Hi, I'm Abdelaleem.</h1>
+    <p class="role">Junior Full-Stack Developer — PHP, Laravel, MySQL</p>
+    <p>
+      I live in Mansoura, Egypt. I build websites and small web systems:
+      the database and API on the back end, and the pages people actually
+      use on the front end.
+    </p>
+    <p class="intro-links">
+      <a href="#projects">See my projects</a>
+      <a href="mailto:bdallymjmal395@gmail.com">bdallymjmal395@gmail.com</a>
+    </p>
+  </section>
 
-    <div class="hero-visual">
-      <div class="code-card">
-        <div class="code-bar">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="code-file">routes/api.php</span>
-        </div>
-<pre><code><span class="code-key">Route</span>::<span class="code-fn">middleware</span>(<span class="code-str">'auth:sanctum'</span>)-&gt;<span class="code-fn">group</span>(<span class="code-key">function</span> () {
-  <span class="code-key">Route</span>::<span class="code-fn">apiResource</span>(<span class="code-str">'employees'</span>, EmployeeController::<span class="code-key">class</span>);
-  <span class="code-key">Route</span>::<span class="code-fn">post</span>(<span class="code-str">'/payrolls/generate-month'</span>,
-    [PayrollController::<span class="code-key">class</span>, <span class="code-str">'generateMonth'</span>]);
-});</code></pre>
-        <p class="code-foot">Real code from <a href="https://github.com/Abdelaleem26/laravel-hr-system" target="_blank" rel="noopener">laravel-hr-system</a></p>
-      </div>
-      <div class="code-tag" aria-hidden="true">7 projects · open code</div>
-    </div>
-  </div>
-</section>
+  <!-- about -->
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p>
+      I'm a third-year Computer Science student at the Faculty of Computers
+      and Information, Kafr El-Sheikh University. In December 2026 I finished
+      the Full Stack PHP program at the National Telecommunication Institute
+      (NTI), Creativa.
+    </p>
+    <p>
+      Most of my work so far is below: a Laravel employee management system,
+      a few websites for restaurants, clinics and a clothing store, and a
+      small Node.js chat server. The code for all of it is public on GitHub,
+      so you can read it before we talk.
+    </p>
+    <dl class="facts">
+      <div><dt>Location</dt><dd>Mansoura, Egypt</dd></div>
+      <div><dt>Back end</dt><dd>PHP, Laravel, MySQL, REST APIs</dd></div>
+      <div><dt>Front end</dt><dd>HTML, CSS, JavaScript, Blade</dd></div>
+      <div><dt>Tools</dt><dd>Git, GitHub, Composer</dd></div>
+    </dl>
+  </section>
 
-<!-- about -->
-<section id="about" class="section">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">02</p>
-      <h2>About</h2>
-      <p class="section-lead">Full-stack Laravel work: solid backends, light front ends that work on any phone.</p>
-    </header>
-    <div class="about-grid">
-      <div class="about-text">
+  <!-- projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <p class="section-note">
+      Five of these have a live demo. The other two run locally — the
+      instructions are in their README files.
+    </p>
+
+    <div class="projects">
+
+      <article class="project">
+        <img src="images/laravel-hr-system.jpg" alt="GitHub page for the laravel-hr-system repository, showing the file list and the latest commits" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Employee Management System</h3>
+        <p class="project-meta">Practice project · PHP, Laravel 12, Blade</p>
         <p>
-          I'm Abdelaleem, a Junior Full-Stack Developer working in PHP and Laravel from Mansoura, Egypt,
-          and a third-year Computer Science student at Kafr El-Sheikh University. I completed the
-          Full Stack PHP program at the National Telecommunication Institute (NTI), Creativa, in December 2026.
+          An API built with Laravel and Sanctum: departments and positions,
+          attendance, leave requests and approvals, monthly payroll, projects
+          and tasks. Access is controlled with roles and policies. It has
+          26 PHPUnit tests covering auth, employees, leave and payroll.
         </p>
+        <p class="project-links">
+          <a href="https://github.com/Abdelaleem26/laravel-hr-system" target="_blank" rel="noopener">Code on GitHub</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <img src="images/dr-mohamed-adel-clinic.jpg" alt="Clinic home page: a photo of the doctor at his desk, the clinic name, and call and WhatsApp buttons, in Arabic" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Dr. Mohamed Adel Makhlouf Clinic</h3>
+        <p class="project-meta">Practice project · HTML, CSS, JavaScript</p>
         <p>
-          I've built an employee management system in Laravel 12, a dependency-free Node.js chat server,
-          and five websites for local businesses — restaurant menus, clinic pages and a clothing store.
-          Every project here was written from scratch, and the code is public on GitHub.
+          A single Arabic page for a clinic: services, the doctor's
+          credentials, and buttons to call or book on WhatsApp.
         </p>
-        <p class="about-honest">
-          I take on freelance projects and collaborate remotely with teams that want clean, working code — delivered, documented and ready to run.
+        <p class="project-links">
+          <a href="https://abdelaleem26.github.io/Drmohamedadelclinic/" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/Abdelaleem26/Drmohamedadelclinic" target="_blank" rel="noopener">Code</a>
         </p>
-      </div>
-      <aside class="fact-card">
-        <h3>At a glance</h3>
-        <dl>
-          <div><dt>Based in</dt><dd>Mansoura, Egypt</dd></div>
-          <div><dt>Focus</dt><dd>PHP · Laravel · REST APIs</dd></div>
-          <div><dt>Also</dt><dd>Node.js with no dependencies</dd></div>
-          <div><dt>Code</dt><dd>public on GitHub</dd></div>
-          <div><dt>Languages</dt><dd>Arabic (native) · English (technical)</dd></div>
-        </dl>
-      </aside>
-    </div>
-  </div>
-</section>
+      </article>
 
-<!-- education -->
-<section id="education" class="section section-alt">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">03</p>
-      <h2>Education</h2>
-      <p class="section-lead">Third year at the Faculty of Computers and Information, Kafr El-Sheikh University.</p>
-    </header>
-    <div class="education-card">
-      <span class="education-mark" aria-hidden="true">KSU</span>
-      <div class="education-body">
-        <h3>Kafr El-Sheikh University</h3>
-        <p class="education-sub">Faculty of Computers and Information</p>
-      </div>
-      <span class="education-pill">Third year · currently studying</span>
-    </div>
-    <div class="education-card">
-      <span class="education-mark" aria-hidden="true">NTI</span>
-      <div class="education-body">
-        <h3>National Telecommunication Institute (NTI)</h3>
-        <p class="education-sub">Full Stack PHP program · Creativa Innovation Hub</p>
-      </div>
-      <span class="education-pill">Completed · December 2026</span>
-    </div>
-  </div>
-</section>
+      <article class="project">
+        <img src="images/haj-sobhi-menu.jpg" alt="Menu page: a plate of koshari on a wooden table beside the restaurant name and a booking button, in Arabic" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Haj Sobhi Restaurant Menu</h3>
+        <p class="project-meta">Practice project · HTML, CSS, JavaScript</p>
+        <p>
+          An online menu with sections, prices and photos, in Arabic and
+          English. The prices sit in one list in the code, so changing a
+          price means editing one line.
+        </p>
+        <p class="project-links">
+          <a href="https://abdelaleem26.github.io/haj-sobhi-restaurant-menu/" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/Abdelaleem26/haj-sobhi-restaurant-menu" target="_blank" rel="noopener">Code</a>
+        </p>
+      </article>
 
-<!-- experience -->
-<section id="experience" class="section">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">04</p>
-      <h2>Experience</h2>
-      <p class="section-lead">Projects built from scratch.</p>
-    </header>
-    <ol class="timeline">
+      <article class="project">
+        <img src="images/luxury-restaurant.jpg" alt="Restaurant landing page: a dark dining room behind the headline, with table booking and menu buttons, in Arabic" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Luxury Restaurant Landing Page</h3>
+        <p class="project-meta">Practice project · HTML, CSS, JavaScript</p>
+        <p>
+          A one-page Arabic site for a restaurant, with a menu section and a
+          table booking form. No libraries.
+        </p>
+        <p class="project-links">
+          <a href="https://abdelaleem26.github.io/luxury-restaurant/" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/Abdelaleem26/luxury-restaurant" target="_blank" rel="noopener">Code</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <img src="images/lulu-dental-clinic.jpg" alt="Dental clinic landing page: a tooth illustration beside the headline and a booking button, in Arabic" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Dental Clinic Landing Page</h3>
+        <p class="project-meta">Practice project · HTML, CSS</p>
+        <p>
+          A single page listing a dental clinic's services, with a booking
+          button and a WhatsApp link.
+        </p>
+        <p class="project-links">
+          <a href="https://abdelaleem26.github.io/lulu-dental-clinic-landing/" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/Abdelaleem26/lulu-dental-clinic-landing" target="_blank" rel="noopener">Code</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <img src="images/banda-store.jpg" alt="Store home page: a seasonal clothing collection hero with two models, and a shop the collection button, in Arabic" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Banda Store</h3>
+        <p class="project-meta">Practice project · HTML, CSS, JavaScript</p>
+        <p>
+          A clothing store front end: product listing, a cart, and the
+          checkout steps, laid out for phones first.
+        </p>
+        <p class="project-links">
+          <a href="https://abdelaleem26.github.io/banda-store/" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/Abdelaleem26/banda-store" target="_blank" rel="noopener">Code</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <img src="images/chat-room.jpg" alt="GitHub page for the chat-room repository, showing server.mjs, cli.mjs and the README" width="720" height="450" loading="lazy" decoding="async">
+        <h3>Chat Room (Node.js)</h3>
+        <p class="project-meta">Practice project · JavaScript</p>
+        <p>
+          A small chat server written in plain Node.js, with no external
+          libraries. Messages go through a simple API protected by a member
+          key, and there's a command-line tool to read and post.
+        </p>
+        <p class="project-links">
+          <a href="https://github.com/Abdelaleem26/chat-room" target="_blank" rel="noopener">Code on GitHub</a>
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- work -->
+  <section class="section">
+    <h2>Work I take on</h2>
+    <ul class="work-list">
       <li>
-        <div class="timeline-when">July 2025</div>
-        <div class="timeline-body">
-          <h3>First site I put online: Dr. Mohamed Adel Makhlouf clinic</h3>
-          <p>A single page for the clinic's services and booking, in plain HTML, CSS and JavaScript with no build tools.</p>
-          <p class="timeline-links"><a href="https://github.com/Abdelaleem26/Drmohamedadelclinic" target="_blank" rel="noopener">repository</a></p>
-        </div>
+        <strong>Websites for small businesses</strong> — restaurants, clinics
+        and shops. A few pages, works well on phones, with call and WhatsApp
+        buttons.
       </li>
       <li>
-        <div class="timeline-when">November 2026</div>
-        <div class="timeline-body">
-          <h3>Three front-end sites in one month</h3>
-          <p>A luxury restaurant landing page, an interactive Egyptian restaurant menu with sections and prices, and a clothing store prototype.</p>
-          <p class="timeline-links">
-            <a href="https://github.com/Abdelaleem26/luxury-restaurant" target="_blank" rel="noopener">luxury-restaurant</a>
-            <a href="https://github.com/Abdelaleem26/haj-sobhi-restaurant-menu" target="_blank" rel="noopener">haj-sobhi-menu</a>
-            <a href="https://github.com/Abdelaleem26/banda-store" target="_blank" rel="noopener">banda-store</a>
-          </p>
-        </div>
+        <strong>Online menus and catalogues</strong> — sections, prices and
+        photos on one link you can send to customers.
       </li>
       <li>
-        <div class="timeline-when">December 2026</div>
-        <div class="timeline-body">
-          <h3>First full backend, plus a Node server</h3>
-          <p>An employee system in Laravel 12: 15 migrations, roles and policies, attendance, leave, payroll, and 26 PHPUnit tests. Next to it, a chat room in Node with no external libraries. Same month, I completed the NTI Full Stack PHP program at Creativa.</p>
-          <p class="timeline-links">
-            <a href="https://github.com/Abdelaleem26/laravel-hr-system" target="_blank" rel="noopener">laravel-hr-system</a>
-            <a href="https://github.com/Abdelaleem26/chat-room" target="_blank" rel="noopener">chat-room</a>
-          </p>
-        </div>
+        <strong>Laravel back ends and APIs</strong> — login, roles and
+        permissions, database design, and the API endpoints your front end
+        needs.
       </li>
-    </ol>
-  </div>
-</section>
+    </ul>
+    <p>
+      If you have something like that in mind, send me the details and I'll
+      tell you what it would take.
+    </p>
+  </section>
 
-<!-- skills -->
-<section id="skills" class="section section-alt">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">05</p>
-      <h2>Skills</h2>
-      <p class="section-lead">Everything here is in a public repository.</p>
-    </header>
-    <div class="skills-grid">
-      <article class="skill-card">
-        <h3><span class="skill-ico" aria-hidden="true">&lt;/&gt;</span> Backend</h3>
-        <ul class="chips">
-          <li>PHP 8.2</li><li>Laravel 12</li><li>Sanctum</li><li>REST API</li>
-          <li>Eloquent</li><li>Roles &amp; policies</li><li>MySQL / SQLite</li>
-          <li>Migrations &amp; seeders</li><li>PHPUnit</li>
-        </ul>
-      </article>
-      <article class="skill-card">
-        <h3><span class="skill-ico" aria-hidden="true">◧</span> Front end</h3>
-        <ul class="chips">
-          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Blade</li>
-          <li>Responsive layout</li><li>Arabic RTL</li><li>Node.js</li>
-        </ul>
-      </article>
-      <article class="skill-card">
-        <h3><span class="skill-ico" aria-hidden="true">⚙</span> Tools</h3>
-        <ul class="chips">
-          <li>Git</li><li>GitHub</li><li>Composer</li><li>Docker / Sail</li><li>Postman</li>
-        </ul>
-      </article>
-      <article class="skill-card">
-        <h3><span class="skill-ico" aria-hidden="true">✓</span> Ways of working</h3>
-        <ul class="chips">
-          <li>Mobile-first</li><li>Clean, readable code</li><li>Public code on GitHub</li>
-          <li>API docs with Postman</li><li>Arabic &amp; English</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- projects -->
-<section id="projects" class="section">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">06</p>
-      <h2>Projects</h2>
-      <p class="section-lead">Seven projects. Five have a live demo you can open right now; all seven have public code.</p>
-    </header>
-    <div class="projects-grid">
-
-      <article class="project-card project-card--feature">
-        <img class="project-thumb" src="images/laravel-hr-system.jpg" alt="GitHub page for the laravel-hr-system repository, showing the file list and the latest commits" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Backend</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Employee Management System (Laravel HR)</h3>
-          <p>An API in Laravel 12 with Sanctum: departments and positions, attendance check-in and check-out, leave requests and approvals, monthly payroll, projects and tasks, announcements, and role-based policies. 15 migrations and 26 PHPUnit tests covering auth, employees, leave and payroll.</p>
-          <ul class="project-langs"><li>PHP</li><li>Blade</li><li>Dockerfile</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://github.com/Abdelaleem26/laravel-hr-system" target="_blank" rel="noopener">View code <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="project-note">Runs locally with <code>php artisan serve</code>. No public demo.</p>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img class="project-thumb" src="images/dr-mohamed-adel-clinic.jpg" alt="Clinic home page: a photo of the doctor at his desk, the clinic name, and call and WhatsApp buttons, in Arabic" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Business site</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Dr. Mohamed Adel Makhlouf Clinic</h3>
-          <p>A single page for the clinic: services, credentials, and a WhatsApp booking button. Arabic RTL with a warm off-white palette.</p>
-          <ul class="project-langs"><li>HTML</li><li>CSS</li><li>JS</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://abdelaleem26.github.io/Drmohamedadelclinic/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">→</span></a>
-            <a class="project-code" href="https://github.com/Abdelaleem26/Drmohamedadelclinic" target="_blank" rel="noopener">View code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img class="project-thumb" src="images/haj-sobhi-menu.jpg" alt="Menu page: a plate of koshari on a wooden table beside the restaurant name and a booking button, in Arabic" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Interactive menu</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Haj Sobhi Restaurant Menu</h3>
-          <p>An Egyptian menu with sections, prices and food photos, an Arabic/English toggle, opening hours and address. Every price lives in an array the owner edits himself.</p>
-          <ul class="project-langs"><li>HTML</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://abdelaleem26.github.io/haj-sobhi-restaurant-menu/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">→</span></a>
-            <a class="project-code" href="https://github.com/Abdelaleem26/haj-sobhi-restaurant-menu" target="_blank" rel="noopener">View code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img class="project-thumb" src="images/luxury-restaurant.jpg" alt="Restaurant landing page: a dark dining room behind the headline, with table booking and menu buttons, in Arabic" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Landing page</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Luxury Restaurant Landing Page</h3>
-          <p>A one-page Arabic RTL site with a dark identity, light motion and a booking section. HTML, CSS and JavaScript, no libraries.</p>
-          <ul class="project-langs"><li>HTML</li><li>CSS</li><li>JS</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://abdelaleem26.github.io/luxury-restaurant/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">→</span></a>
-            <a class="project-code" href="https://github.com/Abdelaleem26/luxury-restaurant" target="_blank" rel="noopener">View code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img class="project-thumb" src="images/lulu-dental-clinic.jpg" alt="Dental clinic landing page: a tooth illustration beside the headline and a booking button, in Arabic" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Landing page</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Dental Clinic Landing Page</h3>
-          <p>A single page for a dental clinic's services with one clear goal: get the visitor to book, or message the clinic on WhatsApp.</p>
-          <ul class="project-langs"><li>HTML</li><li>CSS</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://abdelaleem26.github.io/lulu-dental-clinic-landing/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">→</span></a>
-            <a class="project-code" href="https://github.com/Abdelaleem26/lulu-dental-clinic-landing" target="_blank" rel="noopener">View code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img class="project-thumb" src="images/banda-store.jpg" alt="Store home page: a seasonal clothing collection hero with two models, and a shop the collection button, in Arabic" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Store</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Banda Store Prototype</h3>
-          <p>A clothing store front end: product listing, cart, and a full purchase flow on a phone.</p>
-          <ul class="project-langs"><li>HTML</li><li>JS</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://abdelaleem26.github.io/banda-store/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">→</span></a>
-            <a class="project-code" href="https://github.com/Abdelaleem26/banda-store" target="_blank" rel="noopener">View code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <img class="project-thumb" src="images/chat-room.jpg" alt="GitHub page for the chat-room repository, showing server.mjs, cli.mjs and the README" width="720" height="450" loading="lazy" decoding="async">
-        <div class="project-body">
-          <div class="project-top">
-            <span class="project-tag">Node backend</span>
-            <span class="project-badge">Practice project</span>
-          </div>
-          <h3>Chat Room in Node, no libraries</h3>
-          <p>A one-file Node server: a messages API behind a member key, a CLI to read and post, and storage in a local file.</p>
-          <ul class="project-langs"><li>JavaScript</li></ul>
-          <div class="project-actions">
-            <a class="project-demo" href="https://github.com/Abdelaleem26/chat-room" target="_blank" rel="noopener">View code <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="project-note">Runs locally with <code>node server.mjs</code>. No public demo.</p>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- services -->
-<section id="services" class="section section-alt">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">07</p>
-      <h2>Services</h2>
-      <p class="section-lead">A small, fast site that the owner can edit alone.</p>
-    </header>
-    <div class="services-grid">
-      <article class="service-card">
-        <h3>Business website</h3>
-        <p class="service-for">For restaurants, cafés, clinics and shops</p>
-        <ul class="checklist">
-          <li>4–6 pages: home, menu or services, about, contact</li>
-          <li>Mobile-first responsive design</li>
-          <li>WhatsApp and call buttons</li>
-          <li>Owner edits prices and menu, no developer needed</li>
-          <li>One fixed price, live in 5–7 days</li>
-        </ul>
-      </article>
-      <article class="service-card">
-        <h3>Menu or online catalogue</h3>
-        <p class="service-for">For restaurants and shops that send a PDF menu</p>
-        <ul class="checklist">
-          <li>Sections, prices and photos</li>
-          <li>Arabic / English toggle</li>
-          <li>One link to share on WhatsApp</li>
-          <li>Opens fast on a weak connection</li>
-        </ul>
-      </article>
-      <article class="service-card">
-        <h3>Laravel systems &amp; APIs</h3>
-        <p class="service-for">For projects that need a system behind the screen</p>
-        <ul class="checklist">
-          <li>Authentication with Sanctum</li>
-          <li>Roles and permissions (policies)</li>
-          <li>Database and migrations</li>
-          <li>Postman docs and handover of the code</li>
-        </ul>
-      </article>
-    </div>
-    <ol class="steps">
-      <li><span class="step-num">1</span><p>You send your content: logo, photos, menu or services.</p></li>
-      <li><span class="step-num">2</span><p>I reply with the page plan and one fixed price before we start.</p></li>
-      <li><span class="step-num">3</span><p>Delivery and review, then you edit prices yourself.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- achievements -->
-<section id="achievements" class="section">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">08</p>
-      <h2>Achievements</h2>
-      <p class="section-lead">NTI Full Stack PHP certificate, completed December 2026 — and the work to back it up.</p>
-    </header>
-    <div class="stats">
-      <div class="stat"><strong>8</strong><span>public repositories on GitHub</span></div>
-      <div class="stat"><strong>5</strong><span>business websites, live</span></div>
-      <div class="stat"><strong>1</strong><span>complete Laravel system</span></div>
-      <div class="stat"><strong>1</strong><span>Node server with no libraries</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- testimonials -->
-<section id="testimonials" class="section section-alt">
-  <div class="wrap">
-    <header class="section-head">
-      <p class="section-num" aria-hidden="true">09</p>
-      <h2>Proof, not promises</h2>
-      <p class="section-lead">Everything on this page can be opened, read and tested.</p>
-    </header>
-    <div class="testimonial-grid">
-      <a class="testimonial-card" href="https://github.com/Abdelaleem26" target="_blank" rel="noopener">
-        <span class="testimonial-ico" aria-hidden="true">⌘</span>
-        <h3>The code is all public</h3>
-        <p>Eight repositories, from a clinic site to a full Laravel employee system.</p>
-        <span class="pc-link">github.com/Abdelaleem26 <span aria-hidden="true">→</span></span>
-      </a>
-      <a class="testimonial-card" href="#contact">
-        <span class="testimonial-ico" aria-hidden="true">✉</span>
-        <h3>Ask before you pay</h3>
-        <p>Send me your business details and I'll reply with a plan and a fixed price, no commitment.</p>
-        <span class="pc-link">Get in touch <span aria-hidden="true">→</span></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- cta -->
-<section id="contact" class="section cta">
-  <div class="wrap cta-inner">
-    <p class="section-num" aria-hidden="true">10</p>
-    <h2>Have a project in mind, or a business that needs a website?</h2>
-    <p class="cta-lead">I build full-stack Laravel systems and business websites, and I collaborate remotely with teams and clients. Message me with your idea and I'll reply with a clear plan and one fixed price.</p>
-    <div class="cta-actions">
-      <a class="btn btn-primary" href="https://wa.me/201066795672" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdelaleem-gamal" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" href="https://github.com/Abdelaleem26" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
-</section>
+  <!-- contact -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>The fastest way to reach me is WhatsApp or email.</p>
+    <ul class="contact-list">
+      <li>Email — <a href="mailto:bdallymjmal395@gmail.com">bdallymjmal395@gmail.com</a></li>
+      <li>WhatsApp — <a href="https://wa.me/201066795672" target="_blank" rel="noopener">+20 106 679 5672</a></li>
+      <li>GitHub — <a href="https://github.com/Abdelaleem26" target="_blank" rel="noopener">github.com/Abdelaleem26</a></li>
+      <li>LinkedIn — <a href="https://www.linkedin.com/in/abdelaleem-gamal" target="_blank" rel="noopener">linkedin.com/in/abdelaleem-gamal</a></li>
+    </ul>
+  </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <span class="brand-mark" aria-hidden="true">A</span>
-      <div>
-        <strong>Abdelaleem Gamal</strong>
-        <p>Junior Full-Stack Developer · Mansoura, Egypt · Remote &amp; freelance</p>
-      </div>
-    </div>
-    <nav class="footer-nav" aria-label="Links">
-      <a href="https://github.com/Abdelaleem26" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/abdelaleem-gamal" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="#projects">Projects</a>
-      <a href="#services">Services</a>
-    </nav>
-    <p class="footer-note">
-      © 2026 Abdelaleem Gamal
-    </p>
+  <div class="wrap">
+    <p>© <span id="year">2026</span> Abdelaleem Gamal · Mansoura, Egypt</p>
   </div>
 </footer>
 
