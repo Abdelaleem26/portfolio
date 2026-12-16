@@ -215,3 +215,6 @@ a:hover { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.btn-whatsapp{display:inline-block;background:#128c4b;color:#fff!important;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-whatsapp:hover{background:#0e733d}

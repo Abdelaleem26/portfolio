@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat Room — demo · Abdelaleem Gamal</title>
+<meta name="description" content="A small browser demo of my Node.js chat room project.">
+<link rel="stylesheet" href="styles.css">
+<style>
+.chat{max-width:640px;border:1px solid var(--border);border-radius:16px;padding:20px;margin:24px 0}
+.msgs{display:grid;gap:10px;min-height:220px;align-content:start}
+.msg{background:#f4f4f5;border-radius:12px;padding:10px 14px;max-width:85%}
+.msg.me{justify-self:end;background:#dcf2e3}
+.msg b{display:block;font-size:13px;color:var(--muted)}
+form{display:flex;gap:10px;margin-top:16px}
+input{flex:1;padding:12px;border:1px solid var(--border);border-radius:999px;font:inherit}
+button{padding:12px 20px;border:0;border-radius:999px;background:#1a1a1a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p><a href="index.html">← Back to portfolio</a></p>
+<h1>Chat Room demo</h1>
+<p>The real project is a small chat server in plain Node.js, with a
+command-line tool to read and post messages. It runs locally, so this page
+is a browser demo of the same idea: type a message and it appears in the
+room, with a reply from the room bot.</p>
+<div class="chat">
+<div class="msgs" id="msgs">
+<div class="msg"><b>room</b>Welcome to the room. Say hello.</div>
+</div>
+<form id="f">
+<input id="text" placeholder="Write a message…" autocomplete="off" required>
+<button type="submit">Send</button>
+</form>
+</div>
+<p>Code: <a href="https://github.com/Abdelaleem26/chat-room">github.com/Abdelaleem26/chat-room</a></p>
+</main>
+<script>
+const msgs = document.getElementById('msgs');
+function add(who, text, me) {
+  const div = document.createElement('div');
+  div.className = 'msg' + (me ? ' me' : '');
+  const b = document.createElement('b');
+  b.textContent = who;
+  div.append(b, document.createTextNode(text));
+  msgs.append(div);
+}
+document.getElementById('f').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const input = document.getElementById('text');
+  const text = input.value.trim();
+  if (!text) return;
+  add('you', text, true);
+  input.value = '';
+  setTimeout(() => add('room', 'Got it: "' + text + '"'), 500);
+});
+</script>
+</body>
+</html>
