@@ -1,0 +1,52 @@
+name: Update screenshots from live sites
+'on':
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://abdelaleem26.github.io/portfolio/
+      SHOTS: '[{"f":"screenshots/1-home.png","t":""},{"f":"screenshots/2-mobile.png","t":"","m":1},{"f":"images/dr-mohamed-adel-clinic.jpg","t":"","u":"https://abdelaleem26.github.io/Drmohamedadelclinic/"},{"f":"images/banda-store.jpg","t":"","u":"https://abdelaleem26.github.io/banda-store/"},{"f":"images/haj-sobhi-menu.jpg","t":"","u":"https://abdelaleem26.github.io/haj-sobhi-restaurant-menu/"},{"f":"images/lulu-dental-clinic.jpg","t":"","u":"https://abdelaleem26.github.io/lulu-dental-clinic-landing/"}]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Capture clean screenshots from the live sites
+        run: |
+          npm install --prefix /tmp/pptr puppeteer-core@23
+          cat > /tmp/shots.js <<'JS'
+          const puppeteer = require('puppeteer-core');
+          const fs = require('fs');
+          const path = require('path');
+          (async () => {
+            const shots = JSON.parse(process.env.SHOTS);
+            const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--disable-dev-shm-usage'] });
+            for (const s of shots) {
+              const page = await browser.newPage();
+              await page.setViewport(s.m ? { width: 390, height: 844, isMobile: true, hasTouch: true } : { width: 1280, height: 720 });
+              await page.goto(s.u || process.env.SITE, { waitUntil: 'networkidle2', timeout: 60000 });
+              await page.addStyleTag({ content: '::-webkit-scrollbar{display:none}html{scrollbar-width:none;scroll-behavior:auto!important}' });
+              await new Promise(r => setTimeout(r, 1000));
+              await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); });
+              await new Promise(r => setTimeout(r, 600));
+              fs.mkdirSync(path.dirname(s.f), { recursive: true });
+              const opts = { path: s.f };
+              if (s.f.endsWith('.jpg')) { opts.type = 'jpeg'; opts.quality = 88; }
+              await page.screenshot(opts);
+              console.log('saved', s.f);
+              await page.close();
+            }
+            await browser.close();
+          })();
+          JS
+          NODE_PATH=/tmp/pptr/node_modules node /tmp/shots.js
+      - name: Commit updated screenshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images screenshots
+          git diff --cached --quiet || git commit -m "Update project screenshots from live sites"
+          git push
